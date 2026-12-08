@@ -249,6 +249,199 @@ export default function Services() {
   };
 
   return (
+    <>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://www.nestofficeservices.com/#office-setup",
+      "name": "Office Setup Services in Andheri",
+      "alternateName": [
+        "Office Setup Company in Andheri",
+        "Office Setup Services in Mumbai"
+      ],
+      "serviceType": "Complete Office Setup Services",
+      "description": "NestOffice Services provides complete office setup services in Andheri for businesses establishing a new workspace. As an office setup company in Andheri, NestOffice helps coordinate office search and leasing, customised office interiors, office furniture, electrical infrastructure, HVAC, plumbing and IT networking. Businesses looking for office setup services in Mumbai can access multiple office setup requirements through one reliable point of contact.",
+      "provider": {
+        "@id": "https://www.nestofficeservices.com/#business"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Andheri, Mumbai, Maharashtra, India"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.nestofficeservices.com/#office-maintenance",
+      "name": "Office Maintenance Services in Andheri",
+      "alternateName": [
+        "Office Repair and Maintenance Services in Andheri",
+        "Office Maintenance Services in Mumbai"
+      ],
+      "serviceType": "Office Repair and Maintenance",
+      "description": "NestOffice Services offers office maintenance services in Andheri for businesses that need reliable support for their existing workspaces. Office repair and maintenance services include civil and interior maintenance, electrical maintenance, HVAC and AC maintenance, plumbing, IT networking and other office-related repair requirements. Businesses seeking office maintenance services in Mumbai can coordinate multiple maintenance needs through one service partner.",
+      "provider": {
+        "@id": "https://www.nestofficeservices.com/#business"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Andheri, Mumbai, Maharashtra, India"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.nestofficeservices.com/#office-fitouts",
+      "name": "Office Interior Fit-Out Services in Andheri",
+      "alternateName": [
+        "Office Interior Contractors in Andheri",
+        "Office Interior Designers in Andheri",
+        "Office Interior Fit-Out Services in Mumbai"
+      ],
+      "serviceType": "Office Interior Fit-Outs",
+      "description": "NestOffice Services provides customised office interior fit-out services in Andheri for businesses creating or upgrading their workspaces. Office interior contractors help coordinate office layout, interior execution, workstation planning and related office setup requirements. Businesses searching for office interior designers in Andheri or office interior fit-out services in Mumbai can contact NestOffice for customised commercial office solutions.",
+      "provider": {
+        "@id": "https://www.nestofficeservices.com/#business"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Andheri, Mumbai, Maharashtra, India"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.nestofficeservices.com/#office-renovation",
+      "name": "Office Renovation Services in Andheri",
+      "alternateName": [
+        "Office Renovation Services in Mumbai",
+        "Office Interior Renovation Services"
+      ],
+      "serviceType": "Office Renovation and Refurbishment",
+      "description": "NestOffice Services provides office renovation services in Andheri for businesses planning workspace upgrades, refurbishment, expansion or interior improvements. Office renovation solutions may include civil and interior work, office layout changes, electrical upgrades and coordination of related office services. Businesses looking for office renovation services in Mumbai can work with one service partner to manage their office improvement requirements.",
+      "provider": {
+        "@id": "https://www.nestofficeservices.com/#business"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Andheri, Mumbai, Maharashtra, India"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.nestofficeservices.com/#electrical-services",
+      "name": "Office Electrical Maintenance Services in Andheri",
+      "alternateName": [
+        "Commercial Office Electrical Services in Mumbai",
+        "Office Electrical Maintenance Services in Mumbai"
+      ],
+      "serviceType": "Office Electrical and Power Infrastructure",
+      "description": "NestOffice Services provides office electrical maintenance services in Andheri for commercial workspaces. Services include office electrical maintenance, electrical repairs and office power infrastructure requirements, subject to the project's scope. Businesses looking for commercial office electrical services in Mumbai can coordinate office electrical work through one reliable service provider.",
+      "provider": {
+        "@id": "https://www.nestofficeservices.com/#business"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Andheri, Mumbai, Maharashtra, India"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.nestofficeservices.com/#hvac-services",
+      "name": "Office AC Maintenance Services in Andheri",
+      "alternateName": [
+        "HVAC Maintenance Services in Andheri",
+        "Office AC Maintenance Services in Mumbai"
+      ],
+      "serviceType": "Office HVAC and Air Conditioning",
+      "description": "NestOffice Services provides office AC maintenance services in Andheri for businesses requiring air conditioning and HVAC support. Office HVAC services include maintenance and related installation or repair work according to the service scope. Businesses looking for office AC maintenance services in Mumbai can contact NestOffice to coordinate their office HVAC requirements.",
+      "provider": {
+        "@id": "https://www.nestofficeservices.com/#business"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Andheri, Mumbai, Maharashtra, India"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.nestofficeservices.com/#plumbing-services",
+      "name": "Office Plumbing and Water Management Services in Andheri",
+      "alternateName": [
+        "Commercial Plumbing Services in Mumbai",
+        "Office Plumbing Maintenance Services"
+      ],
+      "serviceType": "Office Plumbing and Water Management",
+      "description": "NestOffice Services coordinates office plumbing and water management services in Andheri for commercial workspaces. Office plumbing maintenance may include plumbing repairs, water-related infrastructure and other office plumbing requirements within the agreed service scope. Businesses seeking commercial plumbing services in Mumbai can connect with NestOffice for reliable office support.",
+      "provider": {
+        "@id": "https://www.nestofficeservices.com/#business"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Andheri, Mumbai, Maharashtra, India"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.nestofficeservices.com/#it-networking",
+      "name": "Office IT and Networking Maintenance Services in Andheri",
+      "alternateName": [
+        "Office IT Maintenance Services in Mumbai",
+        "Office Networking Services in Andheri"
+      ],
+      "serviceType": "Office IT and Networking Maintenance",
+      "description": "NestOffice Services provides office IT and networking maintenance services in Andheri for businesses setting up or maintaining their office infrastructure. Services include office networking support, network infrastructure maintenance and related office IT requirements within the agreed scope. Businesses looking for office IT maintenance services in Mumbai can coordinate their office networking needs through one service partner.",
+      "provider": {
+        "@id": "https://www.nestofficeservices.com/#business"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Andheri, Mumbai, Maharashtra, India"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.nestofficeservices.com/#office-furniture",
+      "name": "Office Furniture and Workstation Solutions in Andheri",
+      "alternateName": [
+        "Office Furniture Services in Mumbai",
+        "Office Workstation Solutions in Andheri"
+      ],
+      "serviceType": "Office Furniture and Workstations",
+      "description": "NestOffice Services provides office furniture and workstation solutions in Andheri for businesses setting up, expanding or upgrading their workspaces. Office furniture and workstation requirements can be coordinated as part of complete office setup and interior fit-out projects. Businesses looking for office furniture solutions in Mumbai can contact NestOffice for office workspace requirements.",
+      "provider": {
+        "@id": "https://www.nestofficeservices.com/#business"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Andheri, Mumbai, Maharashtra, India"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.nestofficeservices.com/#pest-hygiene",
+      "name": "Office Pest Control and Facility Hygiene Services in Andheri",
+      "alternateName": [
+        "Commercial Pest Control Services in Mumbai",
+        "Office Pest Control Services in Andheri"
+      ],
+      "serviceType": "Office Pest Control and Hygiene",
+      "description": "NestOffice Services offers office pest control and facility hygiene services in Andheri for commercial workspaces. Businesses can coordinate office pest control and hygiene-related requirements as part of their office setup or maintenance needs. Companies searching for commercial pest control services in Mumbai can contact NestOffice to discuss the services available for their office premises.",
+      "provider": {
+        "@id": "https://www.nestofficeservices.com/#business"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Andheri, Mumbai, Maharashtra, India"
+      }
+    }
+  ]
+})
+      }}
+    />
+
     <section
       id="services"
       className="services-section section"
@@ -565,5 +758,6 @@ export default function Services() {
         )}
       </AnimatePresence>
     </section>
+    </>
   );
 }
