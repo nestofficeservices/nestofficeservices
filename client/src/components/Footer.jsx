@@ -162,7 +162,7 @@ export default function Footer() {
           {/* Bottom Copyright Bar */}
           <div className="footer-card__bottom">
             <p className="footer-card__copy">
-              &copy; {CURRENT_YEAR} NestOffice Services.. All rights reserved.
+              &copy; {CURRENT_YEAR} NestOffice Services. All rights reserved.
             </p>
           </div>
         </div>
