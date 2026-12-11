@@ -1,4 +1,4 @@
-```jsx
+
 import { useState, useEffect } from "react";
 import "./Header.css";
 
@@ -15,22 +15,6 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
-  // Google Tag Manager Script
-  useEffect(() => {
-    window.dataLayer = window.dataLayer || [];
-
-    const script = document.createElement("script");
-    script.async = true;
-    script.src =
-      "https://www.googletagmanager.com/gtm.js?id=GTM-THMDHRPF";
-
-    document.head.appendChild(script);
-
-    return () => {
-      // Script remains loaded for the application lifecycle
-    };
-  }, []);
-
   // Header Scroll Effect
   useEffect(() => {
     const onScroll = () => {
@@ -38,11 +22,30 @@ export default function Header() {
     };
 
     onScroll();
+
     window.addEventListener("scroll", onScroll, { passive: true });
 
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // Google Tag Manager
+  useEffect(() => {
+    window.dataLayer = window.dataLayer || [];
+
+    window.dataLayer.push({
+      "gtm.start": new Date().getTime(),
+      event: "gtm.js",
+    });
+
+    const script = document.createElement("script");
+    script.async = true;
+    script.src =
+      "https://www.googletagmanager.com/gtm.js?id=GTM-THMDHRPF";
+
+    document.head.appendChild(script);
+  }, []);
+
+  // Navigation Click Handler
   const handleNavClick = (e, href) => {
     e.preventDefault();
     setMenuOpen(false);
@@ -140,7 +143,9 @@ export default function Header() {
               menuOpen ? "Close menu" : "Open menu"
             }
             aria-expanded={menuOpen}
-            onClick={() => setMenuOpen((v) => !v)}
+            onClick={() =>
+              setMenuOpen((v) => !v)
+            }
           >
             <span />
             <span />
@@ -158,7 +163,10 @@ export default function Header() {
           aria-label="Mobile navigation"
           hidden={!menuOpen}
         >
-          <ul className="morph-nav__mobile-list" role="list">
+          <ul
+            className="morph-nav__mobile-list"
+            role="list"
+          >
             {NAV_LINKS.map((link) => (
               <li key={link.href}>
                 <a
@@ -192,4 +200,3 @@ export default function Header() {
     </header>
   );
 }
-```
