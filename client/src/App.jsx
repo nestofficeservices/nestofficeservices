@@ -1,3 +1,4 @@
+
 import Header from "./components/Header.jsx";
 import Hero from "./components/Hero.jsx";
 import About from "./components/About.jsx";
@@ -8,9 +9,173 @@ import ContactForm from "./components/ContactForm.jsx";
 import Footer from "./components/Footer.jsx";
 import WhatsAppButton from "./components/WhatsAppButton.jsx";
 
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.nestofficeservices.com/#business",
+      "name": "NestOffice Services",
+      "url": "https://www.nestofficeservices.com/",
+      "description": "NestOffice Services is a one-stop office setup and office maintenance company serving businesses in Andheri and Mumbai. Services include office setup, office renovation, office interior fit-outs, office repair and maintenance, electrical and power infrastructure, HVAC, plumbing, IT networking, office furniture and pest control. Businesses can manage multiple office requirements through one reliable point of contact.",
+      "parentOrganization": {
+        "@id": "https://nestsquareconsultant.com/#organization"
+      },
+      "logo": "https://www.nestofficeservices.com/logo.png",
+      "image": "https://www.nestofficeservices.com/logo.png",
+      "telephone": "+91 93266 54908",
+      "email": "support@nestofficeservices.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "401, Patel Commercial, Above HDFC Bank, Opp T Series Building, New Link Road, Andheri West",
+        "addressLocality": "Mumbai",
+        "addressRegion": "Maharashtra",
+        "postalCode": "400053",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Andheri, Mumbai, Maharashtra, India"
+        },
+        {
+          "@type": "City",
+          "name": "Mumbai",
+          "sameAs": "https://en.wikipedia.org/wiki/Mumbai"
+        }
+      ],
+      "knowsAbout": [
+        "Office Setup Services in Andheri",
+        "Office Maintenance Services in Andheri",
+        "Office Setup Company in Andheri",
+        "Office Renovation Services in Andheri",
+        "Office Interior Contractors in Andheri",
+        "Office Interior Designers in Andheri",
+        "Office Repair and Maintenance Services in Andheri",
+        "Office Electrical Maintenance Services in Andheri",
+        "Office AC Maintenance Services in Andheri",
+        "Office Interior Fit-Out Services in Andheri",
+        "Office Setup Services in Mumbai",
+        "Office Maintenance Services in Mumbai",
+        "Office Renovation Services in Mumbai",
+        "Office Interior Contractors in Mumbai",
+        "Office Interior Fit-Out Services in Mumbai",
+        "Office Repair and Maintenance Services in Mumbai",
+        "Commercial Office Electrical Services in Mumbai"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Office Setup and Maintenance Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.nestofficeservices.com/#office-setup"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.nestofficeservices.com/#office-maintenance"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.nestofficeservices.com/#office-fitouts"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.nestofficeservices.com/#office-renovation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.nestofficeservices.com/#electrical-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.nestofficeservices.com/#hvac-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.nestofficeservices.com/#plumbing-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.nestofficeservices.com/#it-networking"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.nestofficeservices.com/#office-furniture"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@id": "https://www.nestofficeservices.com/#pest-hygiene"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://nestsquareconsultant.com/#organization",
+      "name": "Nest Square Consultant",
+      "url": "https://nestsquareconsultant.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.nestofficeservices.com/#website",
+      "url": "https://www.nestofficeservices.com/",
+      "name": "NestOffice Services",
+      "publisher": {
+        "@id": "https://www.nestofficeservices.com/#business"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.nestofficeservices.com/#webpage",
+      "url": "https://www.nestofficeservices.com/",
+      "name": "Office Setup and Maintenance Services in Andheri",
+      "description": "Explore one-stop office setup, office renovation, office interior fit-out and office maintenance services in Andheri. NestOffice Services helps businesses manage office requirements through one reliable service partner.",
+      "isPartOf": {
+        "@id": "https://www.nestofficeservices.com/#website"
+      },
+      "about": {
+        "@id": "https://www.nestofficeservices.com/#business"
+      },
+      "mainEntity": {
+        "@id": "https://www.nestofficeservices.com/#business"
+      },
+      "inLanguage": "en-IN"
+    }
+  ]
+};
+
 export default function App() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(websiteSchema),
+        }}
+      />
+
       <a
         href="#main-content"
         className="skip-link visually-hidden"
@@ -20,7 +185,9 @@ export default function App() {
       >
         Skip to main content
       </a>
+
       <Header />
+
       <main id="main-content">
         <Hero />
         <About />
@@ -28,8 +195,8 @@ export default function App() {
         <HowItWorks />
         <Testimonials />
         <ContactForm />
-
       </main>
+
       <Footer />
       <WhatsAppButton />
     </>
