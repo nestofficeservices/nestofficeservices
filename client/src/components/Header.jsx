@@ -1,3 +1,4 @@
+```jsx
 import { useState, useEffect } from "react";
 import "./Header.css";
 
@@ -14,29 +15,61 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
+  // Google Tag Manager Script
+  useEffect(() => {
+    window.dataLayer = window.dataLayer || [];
+
+    const script = document.createElement("script");
+    script.async = true;
+    script.src =
+      "https://www.googletagmanager.com/gtm.js?id=GTM-THMDHRPF";
+
+    document.head.appendChild(script);
+
+    return () => {
+      // Script remains loaded for the application lifecycle
+    };
+  }, []);
+
+  // Header Scroll Effect
   useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 24);
     };
+
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
+
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   const handleNavClick = (e, href) => {
     e.preventDefault();
     setMenuOpen(false);
+
     const target = document.querySelector(href);
+
     if (target) {
-      const headerH = document.querySelector(".header")?.offsetHeight || 80;
-      const top = target.getBoundingClientRect().top + window.scrollY - headerH;
-      window.scrollTo({ top, behavior: "smooth" });
+      const headerH =
+        document.querySelector(".header")?.offsetHeight || 80;
+
+      const top =
+        target.getBoundingClientRect().top +
+        window.scrollY -
+        headerH;
+
+      window.scrollTo({
+        top,
+        behavior: "smooth",
+      });
     }
   };
 
   return (
     <header
-      className={`header morph-nav ${scrolled ? "morph-nav--scrolled" : ""}`}
+      className={`header morph-nav ${
+        scrolled ? "morph-nav--scrolled" : ""
+      }`}
       role="banner"
     >
       <div className="morph-nav__shell">
@@ -59,14 +92,19 @@ export default function Header() {
           </a>
 
           {/* Center Navigation Links */}
-          <nav className="morph-nav__nav" aria-label="Main navigation">
+          <nav
+            className="morph-nav__nav"
+            aria-label="Main navigation"
+          >
             <ul className="morph-nav__list" role="list">
               {NAV_LINKS.map((link) => (
                 <li key={link.href}>
                   <a
                     href={link.href}
                     className="morph-nav__link"
-                    onClick={(e) => handleNavClick(e, link.href)}
+                    onClick={(e) =>
+                      handleNavClick(e, link.href)
+                    }
                   >
                     {link.label}
                   </a>
@@ -75,22 +113,32 @@ export default function Header() {
             </ul>
           </nav>
 
-          {/* Right Action Button: Iridescent Gradient Pill */}
+          {/* Right Action Button */}
           <div className="morph-nav__actions">
             <a
               href="#contact"
               className="morph-nav__cta"
-              onClick={(e) => handleNavClick(e, "#contact")}
+              onClick={(e) =>
+                handleNavClick(e, "#contact")
+              }
             >
-              <span className="morph-nav__cta-inner">Get a Quote</span>
+              <span className="morph-nav__cta-inner">
+                Get a Quote
+              </span>
             </a>
           </div>
 
           {/* Mobile Hamburger Button */}
           <button
             type="button"
-            className={`morph-nav__hamburger ${menuOpen ? "morph-nav__hamburger--open" : ""}`}
-            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            className={`morph-nav__hamburger ${
+              menuOpen
+                ? "morph-nav__hamburger--open"
+                : ""
+            }`}
+            aria-label={
+              menuOpen ? "Close menu" : "Open menu"
+            }
             aria-expanded={menuOpen}
             onClick={() => setMenuOpen((v) => !v)}
           >
@@ -102,7 +150,11 @@ export default function Header() {
 
         {/* Mobile Navigation Drawer */}
         <nav
-          className={`morph-nav__mobile-drawer ${menuOpen ? "morph-nav__mobile-drawer--open" : ""}`}
+          className={`morph-nav__mobile-drawer ${
+            menuOpen
+              ? "morph-nav__mobile-drawer--open"
+              : ""
+          }`}
           aria-label="Mobile navigation"
           hidden={!menuOpen}
         >
@@ -112,19 +164,26 @@ export default function Header() {
                 <a
                   href={link.href}
                   className="morph-nav__mobile-link"
-                  onClick={(e) => handleNavClick(e, link.href)}
+                  onClick={(e) =>
+                    handleNavClick(e, link.href)
+                  }
                 >
                   {link.label}
                 </a>
               </li>
             ))}
+
             <li className="morph-nav__mobile-cta-wrap">
               <a
                 href="#contact"
                 className="morph-nav__cta morph-nav__mobile-cta"
-                onClick={(e) => handleNavClick(e, "#contact")}
+                onClick={(e) =>
+                  handleNavClick(e, "#contact")
+                }
               >
-                <span className="morph-nav__cta-inner">Get a Quote</span>
+                <span className="morph-nav__cta-inner">
+                  Get a Quote
+                </span>
               </a>
             </li>
           </ul>
@@ -133,3 +192,4 @@ export default function Header() {
     </header>
   );
 }
+```
