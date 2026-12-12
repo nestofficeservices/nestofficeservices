@@ -81,7 +81,7 @@ export default function Hero() {
         <div className="hero-col-left">
           <div className="hero-copy-block">
             <h1 className="hero-main-heading">
-              Complete Office Space Solution
+              Complete Office Setup Services in Andheri for Professional Workspaces
             </h1>
 
             <p className="hero-description">
